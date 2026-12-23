@@ -1,3 +1,5 @@
+> **⚠️ Retired:** This repository is archived and no longer maintained. The profiles were last updated in January 2018 and remain available as-is for reference. Issues and pull requests are closed, but you are welcome to fork.
+
 # Prusa Simplify 3d Profiles for MK2(s) and MK3 Printers
 My Simplify 3D Profiles for Prusa MK2(s)/MK3
 
